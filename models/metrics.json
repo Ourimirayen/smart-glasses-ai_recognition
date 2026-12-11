@@ -1,0 +1,81 @@
+{
+  "accuracy": 1.0,
+  "evaluated_on": "validation_split",
+  "note": "accuracy measured on a held-out validation split",
+  "sample_counts": {
+    "BONJOUR": 6084,
+    "MERCI": 3969,
+    "AIDE": 841
+  },
+  "confusion_matrix": [
+    [
+      1217,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      794,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      168,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "report": {
+    "BONJOUR": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1217.0
+    },
+    "MERCI": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 794.0
+    },
+    "AIDE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 168.0
+    },
+    "INCONNU": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 2179.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2179.0
+    }
+  },
+  "classes": [
+    "BONJOUR",
+    "MERCI",
+    "AIDE",
+    "INCONNU"
+  ]
+}

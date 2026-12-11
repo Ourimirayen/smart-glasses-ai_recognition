@@ -6,7 +6,7 @@ The system uses computer vision and machine learning to recognize hand gestures,
 
 **No physical hardware is required.** The entire prototype runs locally using a standard PC, Python, and an optional webcam. Images can also be uploaded manually.
 
----
+--
 
 ## Project Overview
 
